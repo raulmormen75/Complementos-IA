@@ -2,12 +2,12 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "investigacion-profunda",
   "displayName": "Investigación profesional",
-  "version": "0.1.1",
-  "description": "Investigación documental, contraste EGM, redacción profesional y visualizaciones verificables.",
+  "version": "0.1.2",
+  "description": "Investigación documental, contraste EGM, redacción profesional y gráficos verificables en cinco habilidades integradas.",
   "suggestedPrompts": [
-    "Investiga y verifica con fuentes primarias un tema o afirmación concreta",
-    "Audita un documento con citas y separa hechos comprobados de inferencias",
-    "Contrasta registros o documentos relacionados sin mezclar entidades ni fechas"
+    "Investiga este tema con fuentes originales y contrasta las afirmaciones decisivas",
+    "Redacta o revisa un apartado de investigación con citas y referencias verificadas",
+    "Analiza estos datos y prepara una visualización con cifras, unidades y fuentes comprobadas"
   ],
   "author": {
     "name": "Raul"

@@ -14,8 +14,6 @@ Usa búsqueda y apertura de fuentes originales si están disponibles. Si no hay 
 - **Comprobación visual de páginas, PDFs y ligas (sección 7.1):** delega la inspección visual en el subagente integrado `browser` (`invoke_subagent` con `TypeName: "browser"`) cuando esté disponible.
 - **Comprobación independiente y validación de ausencia:** usa `invoke_subagent` (con `TypeName: "self"`, o un subagente definido con `define_subagent` y `EnableWriteTools: false` para auditoría de archivos locales) entregando únicamente la pregunta, las fuentes y los artefactos sin la conclusión esperada.
 
-**Recursos pendientes:** Se recuperaron cinco archivos de la habilidad; no se confirmó el manifiesto original ni la versión del complemento. El caso de aceptación omite una ruta de trabajo privada.
-
 
 # Investigación profunda
 

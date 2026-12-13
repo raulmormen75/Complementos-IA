@@ -1,5 +1,7 @@
-# Respaldo de Investigación profesional 1.0.14
+# Investigación profesional 1.0.14
 
-Se conserva la ruta histórica `investigacion-profunda` para no romper la instalación.
+Actualizado el 13 de diciembre de 2026. Ruta histórica `investigacion-profunda`, conservada para compatibilidad.
 
-Actualización del 13 de diciembre de 2026 desde los archivos accesibles del complemento. Se actualizaron los textos nuevos o de tamaño distinto; los archivos previos de igual tamaño se conservaron o reutilizaron, sin comprobar igualdad byte a byte. Se omiten imágenes de marca no recuperadas y datos de contacto personales de los manifiestos. Los recursos grandes previamente respaldados se conservan. Las pruebas de ejecución de esta revisión están pendientes.
+Inventario de la versión vigente de ChatGPT: 68 archivos. Se cotejaron 63 archivos de texto contra los identificadores Git de sus contenidos UTF-8; 61 coincidieron exactamente, y los dos manifiestos se mantienen sin el correo personal del autor. Se conservan dos recursos grandes del respaldo anterior (`rebotes.html` y `plotly.cjs`), de los mismos tamaños que la versión vigente, sin poder cotejar sus bytes con el archivo original. Tres imágenes de marca no pudieron descargarse: `skills/graficar-analizar/assets/graficos-prisma-icono.png`, `skills/graficar-analizar/assets/graficos-prisma.png` y `skills/investigacion-profunda/assets/prisma-evidencia.png`. El respaldo contiene además documentación histórica, que no forma parte del paquete vigente. No se considera una copia binaria completa.
+
+Las cinco habilidades y sus instrucciones están incluidas. Para compartir con usuarios de Antigravity, usa la [adaptación individual 0.1.2](../adaptaciones/investigacion-profunda/README.md). No se modificó el complemento original de ChatGPT ni los otros complementos del repositorio.

@@ -5,7 +5,7 @@ description: Redacta y revisa capítulos, apartados y anexos de estudios e inves
 
 ## Compatibilidad con Antigravity y Gemini
 
-Usa únicamente herramientas disponibles, recursos autorizados y capacidades incluidas sin cargos adicionales. Las referencias a herramientas de ChatGPT, GPT Images, Codex o subagentes son opcionales: usa un equivalente local o de la plataforma si está disponible. No afirmes que una revisión es independiente si no hay un revisor separado; registra las limitaciones y usa una segunda pasada explícitamente no independiente. No actives facturación ni inventes pruebas.
+Utiliza las capacidades realmente disponibles y los archivos autorizados; las menciones a herramientas específicas de ChatGPT o Codex no constituyen requisitos de esta adaptación. No actives facturación ni contrates servicios externos. Si no hay un subagente separado, haz una segunda pasada y declara que no fue independiente. No inventes fuentes, resultados, capacidades ni pruebas.
 
 
 # Redacción de investigación
