@@ -7,3 +7,5 @@
 5. Entrega el SVG editable y, si corresponde, su PNG del mismo tamaño junto con la fuente usada. Compara los bytes reales de ambos. Simplifica detalles decorativos redundantes si el SVG crece. Conserva los elementos necesarios para representar los datos y explica los casos en que la editabilidad justifique un archivo mayor.
 
 El visor abre archivos locales sin servicios de terceros. Si la sesión no puede mostrar el archivo, entrega el SVG y marca la comprobación visual como pendiente. Cuando corresponda, revisa por separado la interacción del tablero HTML y los resultados en PDF o Excel.
+
+Para iconos en varios temas, animaciones paramétricas o recursos que saldrán a 3D, aplica [diseño de SVG y 3D desde una referencia](diseno-svg-3d.md).

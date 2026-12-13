@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investigación profesional"
+  short_description: "Investiga, contrasta, redacta y grafica"
+  default_prompt: "Usa $investigacion-profesional para investigar este tema y entregar hallazgos con fuentes verificadas."

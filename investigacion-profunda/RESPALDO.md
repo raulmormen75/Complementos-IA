@@ -1,3 +1,5 @@
-# Respaldo de Investigación profunda
+# Respaldo de Investigación profesional 1.0.14
 
-Copia de los cinco archivos accesibles de la habilidad instalada, consultados el 24 de noviembre de 2026. Se omitió una ruta local de trabajo en el caso de aceptación; el resto del contenido se preservó. No se confirmó el manifiesto, el archivo original completo ni la versión del complemento de ChatGPT. Las pruebas de aceptación se incluyen como especificación; no se han ejecutado.
+Se conserva la ruta histórica `investigacion-profunda` para no romper la instalación.
+
+Actualización del 13 de diciembre de 2026 desde los archivos accesibles del complemento. Se actualizaron los textos nuevos o de tamaño distinto; los archivos previos de igual tamaño se conservaron o reutilizaron, sin comprobar igualdad byte a byte. Se omiten imágenes de marca no recuperadas y datos de contacto personales de los manifiestos. Los recursos grandes previamente respaldados se conservan. Las pruebas de ejecución de esta revisión están pendientes.

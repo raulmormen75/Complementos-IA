@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "graficos",
   "displayName": "Gráficos",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Análisis de datos verificables, gráficas, SQL local, matemáticas y tableros editables.",
   "suggestedPrompts": [
     "Analiza un archivo CSV o JSON y genera un tablero HTML interactivo con SVG",
@@ -13,5 +13,12 @@
     "name": "Raul"
   },
   "repository": "https://github.com/raulmormen75/Complementos-IA",
-  "keywords": ["graficos", "datos", "sql", "svg", "tableros", "visualizacion"]
+  "keywords": [
+    "graficos",
+    "datos",
+    "sql",
+    "svg",
+    "tableros",
+    "visualizacion"
+  ]
 }

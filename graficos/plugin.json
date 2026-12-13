@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "graficos",
-  "version": "0.5.7",
+  "version": "0.5.14",
   "description": "Analiza datos verificables y crea tableros, gráficas, mapas, diagramas y explicaciones matemáticas con salida editable.",
   "author": {
     "name": "Raul Morales"

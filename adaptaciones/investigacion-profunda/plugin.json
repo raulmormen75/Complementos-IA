@@ -1,9 +1,9 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "investigacion-profunda",
-  "displayName": "Investigación profunda",
-  "version": "0.1.0",
-  "description": "Investigación documental, verificación contextual, citas y comprobación independiente de fuentes.",
+  "displayName": "Investigación profesional",
+  "version": "0.1.1",
+  "description": "Investigación documental, contraste EGM, redacción profesional y visualizaciones verificables.",
   "suggestedPrompts": [
     "Investiga y verifica con fuentes primarias un tema o afirmación concreta",
     "Audita un documento con citas y separa hechos comprobados de inferencias",
@@ -13,5 +13,11 @@
     "name": "Raul"
   },
   "repository": "https://github.com/raulmormen75/Complementos-IA",
-  "keywords": ["investigacion", "verificacion", "fuentes", "citas", "auditoria"]
+  "keywords": [
+    "investigacion",
+    "verificacion",
+    "fuentes",
+    "citas",
+    "auditoria"
+  ]
 }

@@ -12,9 +12,18 @@ Abre esta guía al crear o rediseñar un tablero, un explorador, un mapa interac
 | Revisar textos o accesibilidad | Trabaja sobre los controles, gráficos y estados solicitados. Usa la comprobación funcional de abajo. |
 | Investigar con usuarios o preparar entrega a desarrollo | Aplica solo cuando el encargo lo pida. Para investigación, define tareas, público y preguntas, y distingue hallazgos observados de hipótesis. Para desarrollo, entrega especificaciones de componentes, datos, interacciones, estados y pruebas de aceptación acordes con lo implementado. |
 
+## Fichas informativas
+
+- Para una ficha sencilla, abre con un título y la respuesta, condición o dato principal. Mantén visibles solo los bloques que ayuden a entender, comparar o decidir. Usa preguntas directas como encabezados cuando orienten y elige una secuencia, lista o tabla solo si aclara la información. Reutiliza el formato de ficha para síntesis similares y conserva los avisos que cambien la interpretación.
+- Verifica las fuentes durante el trabajo. En la pieza muestra atribuciones solo cuando sean necesarias para interpretar o comprobar datos, cuando el usuario las pida o cuando el uso de un recurso lo exija. En ese caso, usa una línea breve junto al dato o una referencia agrupada si cubre varios datos. Deja la procedencia adicional en el mensaje de entrega cuando aporte valor. Evita secciones de fuentes por defecto y filas de enlaces secundarios. Incluye una acción enlazada solo si forma parte del encargo.
+
+Como referencia de composición, la ficha de Alignerr abre con la conclusión y la condición pendiente. Una ilustración sin pie introductorio da paso a preguntas breves. Dos hitos resumen el origen y tres pasos explican la tarea. Repite esa economía de contenido y adapta la estructura a lo que el usuario necesita. Evita convertir esos bloques en secciones obligatorias.
+
+Al comprobar la ficha, revisa cada bloque, imagen, leyenda y enlace en su tamaño real. Retira lo repetido, lo que solo identifica de dónde salió una ilustración y los enlaces secundarios sin función para la tarea, respetando los créditos exigidos. Conserva la ilustración cuando aporta al tema y el texto alternativo cuando corresponda.
+
 ## Composición, gráfica y controles
 
-- Si la numeración visible es necesaria, usa enteros desde 1, sin ceros a la izquierda: 1, 2, 3. Para un avance con total usa 1/7, 2/7, 3/7. Omite numeraciones decorativas. Conserva fechas, códigos, identificadores y otras grafías originales que no sean enumeraciones.
+- En toda numeración visible que redactes o generes, usa números sin ceros de relleno a la izquierda. Enumera listas, pasos, capítulos, escenas, figuras, rótulos y conteos como 1, 2, 3. Para avances usa 1/7, 2/7, 3/7. Si el número tiene decimales, escribe 1.5 en lugar de 01.5 y conserva el cero necesario de 0.5. Conserva el 0 si es un valor real, así como fechas, horas, códigos, identificadores, citas y formatos técnicos que deban mantener su grafía. Omite numeraciones decorativas. Comprueba los números visibles en el resultado final, incluidos los integrados en gráficos, imágenes, SVG, video o documentos. Si detectas ceros de relleno a la izquierda, corrígelos y vuelve a revisar la salida.
 - Antes de entregar, comprueba que ningún antetítulo ni recuadro repetido convierta la composición en una plantilla. Conserva los recuadros que cumplan una función identificable y deja que los títulos, el espacio y las gráficas organicen las secciones.
 
 - En todo material basado en una investigación, verifica el diseño, los colores y la familia tipográfica en la fuente original o en su guía oficial. Adapta esos elementos al canal, al tamaño y al público. Si hay varias fuentes, propón la identidad principal según su papel y confirma el criterio si cambia la presentación. Evita atribuir tipografía, colores o recursos que no se pudieron confirmar y conserva una sola familia tipográfica.

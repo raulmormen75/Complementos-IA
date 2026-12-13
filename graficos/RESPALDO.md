@@ -1,3 +1,3 @@
-# Respaldo de Gráficos 0.5.7
+# Respaldo de Gráficos 0.5.14
 
-Se conservan los 43 archivos de texto iniciales y se recuperaron `skills/graficar-analizar/assets/rebotes.html`, `assets/vendor/plotly.cjs` y `assets/vendor/three-surface.cjs` dentro de la habilidad. Quedan cuatro imágenes de marca: `assets/graficos-prisma-icono.png`, `assets/graficos-prisma.png` y sus dos copias dentro de `skills/graficar-analizar/assets/`. El archivo completo no se pudo descargar. No se ha probado la ejecución. Consulta `adaptaciones/graficos` para la versión portátil preliminar.
+Actualización del 13 de diciembre de 2026 desde los archivos accesibles del complemento. Se actualizaron los textos nuevos o de tamaño distinto; los archivos previos de igual tamaño se conservaron o reutilizaron, sin comprobar igualdad byte a byte. Se omiten imágenes de marca no recuperadas y datos de contacto personales de los manifiestos. Los recursos grandes previamente respaldados se conservan. Las pruebas de ejecución de esta revisión están pendientes.

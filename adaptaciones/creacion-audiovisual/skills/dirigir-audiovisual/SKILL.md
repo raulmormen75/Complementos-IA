@@ -112,3 +112,8 @@ Conservar narraciones y material aprobado; no regenerar voces, acelerar audio o 
 
 Entregar una respuesta breve con resultado, archivo útil, comprobaciones reales y pendientes materiales. Distinguir «propuesto», «implementado», «renderizado», «inspeccionado» y «validado».
 
+## Preferencias visuales y coherencia de producción
+
+- Usa Plus Jakarta Sans como fuente general y Noto Sans para TecnóPoli, salvo que el encargo exija otra identidad. Prefiere formas curvas, remates suaves e íconos compuestos por concepto central cuando aporten claridad. El estilo Aesthetic de generación Z se aplica solo por solicitud.
+- Si animas gráficas, conserva longitud y escala de las barras al redondearlas; presenta las referencias al pie con «Fuente:». Mantén las mismas cifras, unidades y fuentes en gráfica, narración y subtítulos. Numera los órdenes visibles sin ceros de relleno, salvo formatos obligatorios.
+- Agrupa las dudas de estilo y audio en una pregunta breve; conserva las decisiones aprobadas. Revisa la exportación final y distingue render real, vista previa y material pendiente. Entrega MP4 cuando se solicite y sea viable.

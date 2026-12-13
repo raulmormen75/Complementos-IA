@@ -1,0 +1,9 @@
+interface:
+  display_name: Redacción de investigación
+  short_description: Redactar capítulos y estudios con el estilo de Raul
+  default_prompt: Usa $redaccion-de-investigacion para redactar este apartado a partir
+    de los hallazgos y sus fuentes.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

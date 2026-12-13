@@ -17,7 +17,7 @@
     "brandColorDark": "#0C8B72"
   },
   "name": "graficos",
-  "version": "0.5.7",
+  "version": "0.5.14",
   "description": "Analiza datos verificables y crea tableros, gr\u00e1ficas, mapas, diagramas y explicaciones matem\u00e1ticas con salida editable.",
   "author": {
     "name": "Raul Morales"

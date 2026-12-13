@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elephant-Goldfish para evidencia"
+  short_description: "Contrasta fuentes, versiones y cálculos"
+  default_prompt: "Usa $contrastar-evidencia para comprobar si estas fuentes respaldan la conclusión."

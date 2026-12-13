@@ -35,7 +35,7 @@ No es necesario recorrer páginas materialmente ajenas. Sí es obligatorio busca
 
 - `SOPORTE DIRECTO`: la fuente expresa la afirmación con el mismo alcance sustantivo.
 - `SOPORTE PARCIAL`: respalda solo una parte o un alcance menor. Explica la diferencia.
-- `INFERENCIA`: la afirmación requiere una deducción que la fuente no formula. Esta clasificación sirve para detectar y excluir inferencias del agente, no para autorizar su presentación, ni siquiera etiquetadas. Informa únicamente el contenido explícito disponible y la falta de respaldo para la afirmación consultada.
+- `INFERENCIA`: deriva razonablemente de la evidencia, pero la fuente no la formula. Preséntala como interpretación propia.
 - `SOPORTE LIMITADO`: existe una mención pertinente, pero no aporta desarrollo suficiente.
 - `NO CONFIRMADO`: no existe evidencia accesible suficiente o el pasaje no pudo comprobarse.
 - `CONTRADICHO`: una fuente confiable presenta información incompatible.
@@ -71,21 +71,9 @@ Conserva una relación interna entre afirmación, fuente, localizador, versión 
 - No hagas una afirmación más amplia, fuerte o concluyente que la fuente.
 - Usa fragmentos textuales breves cuando su formulación exacta aporte valor. Añade siempre página o páginas; en HTML sin paginación, indica sección, apartado, nombre del campo o tabla, identificador del registro y las primeras palabras del pasaje. No uses como localizador definitivo números de línea producidos por un extractor variable.
 - Distingue página impresa y posición del visor cuando difieran; cita la numeración impresa y añade la posición del visor si facilita localizar el pasaje. En tablas, comprueba encabezados, unidades, denominadores y notas antes de extraer valores.
-- Para lo demás, usa paráfrasis fiel y localizable sin agregar interpretaciones, deducciones, explicaciones causales, generalizaciones ni conclusiones propias. Acortar o reformular no autoriza a completar lo que la fuente no dice. Identifica una traducción propia y conserva el fragmento original cuando su formulación sea decisiva; no presentes una traducción como cita literal en el idioma de la fuente.
-- No produzcas cálculos derivados como parte de la investigación documental. Reporta los datos y cálculos expresamente publicados con sus unidades y reservas. Si se pide un cálculo adicional, distingue que requiere una tarea de cálculo fuera del alcance de este complemento; no lo atribuyas a la fuente ni lo incorpores como hallazgo documental.
-- Puedes reunir información explícita de varias fuentes, identificando qué aporta cada una, sin deducir nuevas relaciones ni presentar la integración como definición compartida. Las opiniones, hipótesis, interpretaciones y conclusiones formuladas por los autores se atribuyen expresamente a ellos y conservan su grado de certeza; no se convierten en hechos demostrados.
-
-### 7.1 Comprobación obligatoria de páginas y pasajes
-
-- Vincula internamente cada afirmación con el pasaje exacto, archivo o versión examinada, sección, numeración impresa y posición física en el PDF o visor. Conserva por separado las páginas consultadas únicamente para entender el contexto. No muestres una matriz salvo petición expresa.
-- Antes de entregar, abre y comprueba visualmente cada página que aparecerá en la cita. El texto extraído, OCR, índice, resultados de búsqueda o número de bloque solo localizan candidatos; no confirman la página. Comprueba que el pasaje visible respalde la redacción final, incluidos sujetos, fechas, unidades y reservas.
-- Si la numeración impresa y la posición del visor difieren, muestra ambas: «p. 15 impresa; página 18 del PDF». La posición física se cuenta desde 1, incluida la portada; no confundas índices de herramientas que empiezan en 0 con páginas. Comprueba cada correspondencia, sin asumir un desplazamiento constante entre capítulos, anexos o numeración romana.
-- Si no hay numeración impresa, indica «página 18 del PDF, sin numeración impresa». No inventes páginas para HTML: usa sección, campo, tabla y un fragmento breve localizable.
-- Cita solo páginas que aporten evidencia, condiciones o reservas necesarias para la afirmación. Mantén la revisión de párrafos vecinos, incluso entre páginas, pero no agregues esas páginas a la cita por el solo hecho de haberlas consultado.
-- Usa «pp. 15 y 19» para evidencia discontinua, no «pp. 15–19». Un intervalo continuo exige que cada página incluida aporte respaldo; comprueba también las páginas intermedias. Si varias afirmaciones usan páginas diferentes, coloca el localizador correspondiente junto a cada afirmación.
-- Para Word, comprueba la página en una versión paginada identificada (documento visualizado o exportación examinada). No deduzcas páginas del orden de párrafos del XML, de saltos estimados ni de otra versión. Si cambió el documento o su paginación, vuelve a comprobar los localizadores. Una página de una exportación se identifica como tal y no se atribuye automáticamente al Word del usuario.
-- La comprobación final se hace desde la cita hacia la fuente: abre exactamente la página que se entregará y localiza allí el pasaje. No reutilices números de respuestas anteriores, resúmenes o subagentes sin comprobarlos.
-- Si no puede comprobarse la página, marca `PÁGINA NO CONFIRMADA`, omite cualquier número supuesto y ofrece sección y fragmento breve localizable cuando estén comprobados. Separa esta limitación de la verificación del contenido: no declares verificado un pasaje que tampoco pudiste examinar. No presentes como cumplido un requisito de página exacta pendiente.
+- Para lo demás, usa paráfrasis fiel y localizable. Separa claramente dato, cita, síntesis, inferencia y conclusión propia. Identifica una traducción propia y conserva el fragmento original cuando su formulación sea decisiva; no presentes una traducción como cita literal en el idioma de la fuente.
+- Identifica los cálculos propios, sus datos de origen, unidades y fórmula. Una derivación comprobada no es una cita textual ni un resultado expresado por la fuente; verifica la aritmética con una herramienta cuando la complejidad o el riesgo lo justifiquen.
+- Si varias fuentes forman una síntesis, explica qué aporta cada una y no presentes la integración como definición literal compartida.
 
 ## 8. Condición de entrega
 
@@ -94,8 +82,6 @@ No entregues una afirmación central como comprobada hasta que:
 - la fuente original o la corroboración secundaria suficiente haya sido abierta;
 - el contexto pertinente haya sido revisado;
 - el localizador permita encontrar la evidencia;
-- cada página citada haya sido comprobada visualmente contra el pasaje y la redacción final; si no es posible, se declare `PÁGINA NO CONFIRMADA` sin números supuestos;
-- la respuesta no añada inferencias, interpretaciones ni conclusiones del agente, y atribuya expresamente las formuladas por los autores;
 - la redacción conserve el alcance de la fuente y su calidad, versión y reservas permitan sostener la afirmación;
 - la liga final lleve al contenido atribuido, con las condiciones de acceso expresadas; si el acceso es intermitente o no puede ofrecerse enlace, aplica el estado de limitación correspondiente de la sección 6 sin declarar una entrega plenamente comprobable;
 - cualquier contradicción o limitación material esté expresada.

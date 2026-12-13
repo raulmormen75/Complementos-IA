@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "creacion-audiovisual",
   "displayName": "Creación audiovisual",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Dirección audiovisual, animación, montaje y sonido con flujos editables y herramientas locales.",
   "suggestedPrompts": [
     "Diseña el guion y plan de escenas en JSON para un video corto de datos",
@@ -13,5 +13,12 @@
     "name": "Raul"
   },
   "repository": "https://github.com/raulmormen75/Complementos-IA",
-  "keywords": ["audiovisual", "video", "animacion", "remotion", "ffmpeg", "svg"]
+  "keywords": [
+    "audiovisual",
+    "video",
+    "animacion",
+    "remotion",
+    "ffmpeg",
+    "svg"
+  ]
 }

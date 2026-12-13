@@ -1,0 +1,10 @@
+interface:
+  display_name: Investigación profunda
+  short_description: Verifica fuentes y conserva su sentido original
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+  brand_color: '#175E68'
+  default_prompt: Usa $investigacion-profunda para comprobar esta solicitud con fuentes
+    originales y ligas verificadas.
+policy:
+  allow_implicit_invocation: true

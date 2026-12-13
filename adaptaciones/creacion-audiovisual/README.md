@@ -1,6 +1,6 @@
-# Creación audiovisual · Adaptación 0.1.0
+# Creación audiovisual · Adaptación 0.1.1
 
-Paquete preliminar para Antigravity y Gemini CLI; también incluye una habilidad que puede importarse en Gemini Apps. La versión 0.1.0 corresponde a la adaptación, no al complemento original.
+Paquete preliminar para Antigravity y Gemini CLI; también incluye una habilidad que puede importarse en Gemini Apps. La versión 0.1.1 corresponde a la adaptación, no al complemento original.
 
 ## Instalación local
 
@@ -21,3 +21,7 @@ Conserva la dirección por escena y la prueba de render. Usa FFmpeg, Node.js, Py
 Sin cargos adicionales: no se incluyen claves, servidores remotos, créditos, instalaciones automáticas ni servicios de pago. Comprueba las licencias de cada dependencia. Las pruebas de activación, validación, FFmpeg, Playwright WebGL2, Remotion, MoviePy 2 y Manim en Antigravity (Ubuntu WSL2) están documentadas en [PRUEBAS.md](../PRUEBAS.md).
 
 Fuentes: https://antigravity.google/docs/build-plugins/ · https://geminicli.com/docs/extensions/reference/ · https://support.google.com/gemini/answer/18560919
+
+## Actualización del 13 de diciembre de 2026
+
+Se incorporaron preferencias generales de tipografía, diseño, coherencia de cifras, narración y subtítulos. La versión vigente del complemento de ChatGPT no pudo consultarse; se conserva el respaldo histórico y no se afirma equivalencia con una versión más reciente. No se ejecutó un render de prueba.

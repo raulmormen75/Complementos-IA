@@ -38,3 +38,5 @@ Clasifica la solicitud por su contenido, estructura y objetivo. Usa texto, pasos
 - Para otra demostración de rebotes usa `node scripts/crear-rebotes.mjs config.json salida.html`. Valida forma, gravedad, altura, rebote, duración, paleta, título y procedencia. Para nuevos diagramas o simulaciones se pueden reutilizar los [motores editables](../assets/movimiento-src/README.md) desde Node.js y el navegador.
 - Usa WebGL 2 para la vista con Postprocessing. Si el visor restringe WebGL o WebAssembly, ofrece las opciones compatibles. Identifica en pantalla cuándo reproduce una trayectoria preparada y conserva la tabla y la representación 2D.
 - Mantén la ruta base, Excel, PDF, PNG y SVG disponibles según el encargo. Añade motores solo a resultados que los usan. Cuando el modelo pueda continuar, verifica la descarga o apertura antes de declarar que la salida es utilizable.
+
+Si la elección incluye iconos originales, ilustraciones, animación vectorial o un modelo 3D editable, usa [diseño de SVG y 3D desde una referencia](diseno-svg-3d.md) para precisar el método, la salida y la prueba inicial.

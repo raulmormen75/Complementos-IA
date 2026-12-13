@@ -15,15 +15,12 @@ El subagente investigador debe devolver por cada afirmación:
 - fuente original y tipo de fuente;
 - liga directa;
 - localizador exacto;
-- página impresa y posición física comprobadas visualmente, versión examinada y pasaje que respalda cada afirmación; páginas de contexto registradas por separado; `PÁGINA NO CONFIRMADA` si falta esa comprobación;
 - fragmento breve o síntesis fiel del pasaje completo;
 - contexto revisado;
 - clasificación del respaldo y calidad de la evidencia para acreditar el hecho;
 - versión o fecha pertinente, limitaciones, condiciones de acceso, contenido efectivamente examinado y contradicciones.
 
 El comprobador recibe la pregunta, las fuentes y los artefactos indispensables, pero no la conclusión esperada. Debe abrir de nuevo las fuentes decisivas y señalar cualquier afirmación que amplíe, mezcle o deforme la evidencia.
-
-Todos los roles excluyen inferencias, interpretaciones y conclusiones propias de la entrega. Admiten citas, traducciones y paráfrasis fieles; las interpretaciones de autores se atribuyen expresamente. El comprobador y el agente principal contrastan cada página citada visualmente con su pasaje conforme a la sección 7.1 del protocolo; no aceptan una página solo porque otro agente la indique.
 
 El validador de ausencia debe probar términos alternativos, siglas, nombres completos, identificadores, periodos y repositorios plausibles. Su resultado significa `NO SE LOCALIZÓ EVIDENCIA SUFICIENTE`, nunca inexistencia absoluta.
 

@@ -1,0 +1,29 @@
+{
+  "interface": {
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Investiga este tema, contrasta las fuentes y redacta los hallazgos con citas y referencias.",
+      "Interpreta estos datos y presenta los hallazgos con una gráfica si facilita la comparación.",
+      "Revisa este documento, identifica la versión consultable y prepara su referencia bibliográfica."
+    ],
+    "developerName": "Raul Morales",
+    "displayName": "Investigación profesional",
+    "longDescription": "Reúne Investigación profunda, Redacción de investigación, Gráficos y una revisión de evidencia basada en Elephant-Goldfish Model. Convierte preguntas, documentos y datos en análisis escritos y visuales con fuentes verificadas y límites explícitos.",
+    "shortDescription": "Investiga, redacta y grafica",
+    "capabilities": []
+  },
+  "name": "investigacion-profesional",
+  "version": "1.0.14",
+  "description": "Investiga en fuentes originales, contrasta información, interpreta datos y redacta estudios con referencias verificadas. Integra gráficos y otras visualizaciones cuando aportan claridad.",
+  "author": {
+    "name": "Raul Morales"
+  },
+  "keywords": [
+    "investigación",
+    "contraste",
+    "redacción",
+    "análisis",
+    "gráficos"
+  ],
+  "skills": "./skills"
+}
